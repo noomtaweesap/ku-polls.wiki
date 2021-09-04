@@ -10,4 +10,4 @@
 # Acceptance Criteria
 1. The web app show the vote results for each poll questions.
 2. The web app allowed users to vote while the poll is open.
-3. 
+3. The web app displays list of current poll questions.
