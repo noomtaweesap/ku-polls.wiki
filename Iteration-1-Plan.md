@@ -1,5 +1,6 @@
 # Goal for the iteration
+- A working web app for users to vote and submit the poll's questions and able to see vote results.
 
-# Features to implement (discussed in class)
+# Features to implement
 
-# Acceptance Criteria - when is the work done? how will you test the code?
+# Acceptance Criteria
