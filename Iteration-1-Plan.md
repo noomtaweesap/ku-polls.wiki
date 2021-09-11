@@ -1,7 +1,7 @@
-# Goal for the iteration
+# Goal
 - A working web app for users to vote and submit the poll's questions and able to see vote results.
 
-# Features to implement
+# Features
 1. Users allow to submit a vote for poll's question.
 2. Users can see the vote result.
 3. Users are able to see list of the poll.
