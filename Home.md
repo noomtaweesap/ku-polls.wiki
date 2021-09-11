@@ -1,6 +1,9 @@
-Welcome to the ku-polls wiki!<br/>
+# ku-polls
 
-[[Vision Statement]]<br/>
-[[Requirements]]<br/>
+## Project Documents
+All project-related documents are in the [wiki home](../../wiki/home)
 
-[[Iteration 1 Plan]]<br/>
+[Vision Statement](../../wiki/Vision%20Statement)<br/><br/>
+[Requirements](../../wiki/Requirements)<br/><br/>
+Interations<br/><br/>
+-[Iteration 1 Plan](../../wiki/Iteration%201%20Plan)
